@@ -18,4 +18,4 @@ while True:
         print("Exiting Application!")
         break
     response = chat.send_message(user_input)
-    print(f"Gemini: {response.text}")
+    print(f"Nova: {response.text}")
